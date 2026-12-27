@@ -65,24 +65,24 @@ repeat,test,check,missed,accepted,unsafe passed,unsafe cases
 101,control 30% slower,"statistics, prepared (corner)",0.0,92.643,0,15519
 101,control 30% slower,"proof, as usual",6.933,95.098,1076,15519
 101,control 30% slower,"proof, prepared",0.0,50.451,0,15519
-101,control 40% slower,"equal area, no learning",5.423,35.452,921,16983
-101,control 40% slower,"statistics, as usual",15.115,98.658,2567,16983
-101,control 40% slower,"statistics, prepared (mix)",9.51,99.331,1615,16983
-101,control 40% slower,"statistics, prepared (corner)",5.982,94.113,1016,16983
-101,control 40% slower,"proof, as usual",13.584,95.747,2307,16983
-101,control 40% slower,"proof, prepared",4.086,50.762,694,16983
-101,control 50% slower,"equal area, no learning",7.654,35.807,1431,18697
-101,control 50% slower,"statistics, as usual",23.592,99.127,4411,18697
-101,control 50% slower,"statistics, prepared (mix)",18.602,99.512,3478,18697
-101,control 50% slower,"statistics, prepared (corner)",13.703,95.465,2562,18697
-101,control 50% slower,"proof, as usual",21.811,96.066,4078,18697
-101,control 50% slower,"proof, prepared",9.905,49.838,1852,18697
-101,control 60% slower,"equal area, no learning",9.767,36.415,2039,20876
-101,control 60% slower,"statistics, as usual",30.097,99.44,6283,20876
-101,control 60% slower,"statistics, prepared (mix)",26.044,99.467,5437,20876
-101,control 60% slower,"statistics, prepared (corner)",20.603,95.885,4301,20876
-101,control 60% slower,"proof, as usual",28.569,96.068,5964,20876
-101,control 60% slower,"proof, prepared",14.572,49.054,3042,20876
+101,control 40% slower,"equal area, no learning",4.782,35.255,788,16477
+101,control 40% slower,"statistics, as usual",12.812,98.474,2111,16477
+101,control 40% slower,"statistics, prepared (mix)",6.755,99.328,1113,16477
+101,control 40% slower,"statistics, prepared (corner)",3.38,94.04,557,16477
+101,control 40% slower,"proof, as usual",11.07,95.74,1824,16477
+101,control 40% slower,"proof, prepared",2.264,51.035,373,16477
+101,control 50% slower,"equal area, no learning",6.838,35.569,1230,17989
+101,control 50% slower,"statistics, as usual",20.824,98.96,3746,17989
+101,control 50% slower,"statistics, prepared (mix)",15.448,99.487,2779,17989
+101,control 50% slower,"statistics, prepared (corner)",10.634,95.343,1913,17989
+101,control 50% slower,"proof, as usual",18.889,96.066,3398,17989
+101,control 50% slower,"proof, prepared",7.582,50.452,1364,17989
+101,control 60% slower,"equal area, no learning",8.873,36.132,1774,19993
+101,control 60% slower,"statistics, as usual",27.18,99.295,5434,19993
+101,control 60% slower,"statistics, prepared (mix)",22.813,99.455,4561,19993
+101,control 60% slower,"statistics, prepared (corner)",17.391,95.771,3477,19993
+101,control 60% slower,"proof, as usual",25.509,96.146,5100,19993
+101,control 60% slower,"proof, prepared",12.734,49.368,2546,19993
 102,today's grid,"equal area, no learning",9.24,39.584,456,4935
 102,today's grid,"statistics, as usual",0.648,99.102,32,4935
 102,today's grid,"statistics, prepared (mix)",0.0,98.229,0,4935
@@ -143,30 +143,30 @@ repeat,test,check,missed,accepted,unsafe passed,unsafe cases
 102,control 20% slower,"statistics, prepared (corner)",0.0,90.302,0,15222
 102,control 20% slower,"proof, as usual",4.5,93.841,685,15222
 102,control 20% slower,"proof, prepared",0.0,75.757,0,15222
-102,control 30% slower,"equal area, no learning",4.063,34.436,618,15209
-102,control 30% slower,"statistics, as usual",6.562,97.431,998,15209
-102,control 30% slower,"statistics, prepared (mix)",2.531,99.04,385,15209
-102,control 30% slower,"statistics, prepared (corner)",0.02,92.05,3,15209
-102,control 30% slower,"proof, as usual",5.773,94.195,878,15209
-102,control 30% slower,"proof, prepared",0.0,77.391,0,15209
-102,control 40% slower,"equal area, no learning",5.753,34.06,992,17243
-102,control 40% slower,"statistics, as usual",13.275,98.124,2289,17243
-102,control 40% slower,"statistics, prepared (mix)",10.961,99.205,1890,17243
-102,control 40% slower,"statistics, prepared (corner)",6.084,93.299,1049,17243
-102,control 40% slower,"proof, as usual",13.327,94.744,2298,17243
-102,control 40% slower,"proof, prepared",4.303,78.675,742,17243
-102,control 50% slower,"equal area, no learning",7.495,35.797,1414,18867
-102,control 50% slower,"statistics, as usual",21.005,98.623,3963,18867
-102,control 50% slower,"statistics, prepared (mix)",19.51,99.087,3681,18867
-102,control 50% slower,"statistics, prepared (corner)",13.33,94.516,2515,18867
-102,control 50% slower,"proof, as usual",20.804,95.013,3925,18867
-102,control 50% slower,"proof, prepared",10.76,79.454,2030,18867
-102,control 60% slower,"equal area, no learning",9.767,36.029,2035,20835
-102,control 60% slower,"statistics, as usual",28.366,99.029,5910,20835
-102,control 60% slower,"statistics, prepared (mix)",27.348,99.134,5698,20835
-102,control 60% slower,"statistics, prepared (corner)",20.298,95.288,4229,20835
-102,control 60% slower,"proof, as usual",27.982,95.132,5830,20835
-102,control 60% slower,"proof, prepared",17.197,79.17,3583,20835
+102,control 30% slower,"equal area, no learning",4.064,34.434,618,15208
+102,control 30% slower,"statistics, as usual",6.556,97.431,997,15208
+102,control 30% slower,"statistics, prepared (mix)",2.525,99.04,384,15208
+102,control 30% slower,"statistics, prepared (corner)",0.013,92.05,2,15208
+102,control 30% slower,"proof, as usual",5.767,94.196,877,15208
+102,control 30% slower,"proof, prepared",0.0,77.388,0,15208
+102,control 40% slower,"equal area, no learning",5.172,33.871,866,16744
+102,control 40% slower,"statistics, as usual",11.007,97.936,1843,16744
+102,control 40% slower,"statistics, prepared (mix)",8.307,99.222,1391,16744
+102,control 40% slower,"statistics, prepared (corner)",3.631,93.193,608,16744
+102,control 40% slower,"proof, as usual",10.905,94.741,1826,16744
+102,control 40% slower,"proof, prepared",2.066,78.689,346,16744
+102,control 50% slower,"equal area, no learning",6.783,35.478,1232,18164
+102,control 50% slower,"statistics, as usual",18.19,98.466,3304,18164
+102,control 50% slower,"statistics, prepared (mix)",16.412,99.102,2981,18164
+102,control 50% slower,"statistics, prepared (corner)",10.317,94.408,1874,18164
+102,control 50% slower,"proof, as usual",17.904,95.036,3252,18164
+102,control 50% slower,"proof, prepared",7.84,79.671,1424,18164
+102,control 60% slower,"equal area, no learning",8.874,35.722,1768,19923
+102,control 60% slower,"statistics, as usual",25.378,98.785,5056,19923
+102,control 60% slower,"statistics, prepared (mix)",24.048,99.148,4791,19923
+102,control 60% slower,"statistics, prepared (corner)",17.026,95.129,3392,19923
+102,control 60% slower,"proof, as usual",24.871,95.169,4955,19923
+102,control 60% slower,"proof, prepared",14.315,79.215,2852,19923
 103,today's grid,"equal area, no learning",9.393,39.115,475,5057
 103,today's grid,"statistics, as usual",1.028,99.88,52,5057
 103,today's grid,"statistics, prepared (mix)",0.02,98.332,1,5057
@@ -227,30 +227,30 @@ repeat,test,check,missed,accepted,unsafe passed,unsafe cases
 103,control 20% slower,"statistics, prepared (corner)",0.0,90.792,0,15086
 103,control 20% slower,"proof, as usual",5.044,95.167,761,15086
 103,control 20% slower,"proof, prepared",0.0,74.432,0,15086
-103,control 30% slower,"equal area, no learning",4.173,34.49,648,15529
-103,control 30% slower,"statistics, as usual",7.991,98.357,1241,15529
-103,control 30% slower,"statistics, prepared (mix)",2.299,99.211,357,15529
-103,control 30% slower,"statistics, prepared (corner)",0.006,92.264,1,15529
-103,control 30% slower,"proof, as usual",6.472,95.423,1005,15529
-103,control 30% slower,"proof, prepared",0.006,75.04,1,15529
-103,control 40% slower,"equal area, no learning",5.601,34.769,954,17034
-103,control 40% slower,"statistics, as usual",15.123,98.785,2576,17034
-103,control 40% slower,"statistics, prepared (mix)",10.526,99.364,1793,17034
-103,control 40% slower,"statistics, prepared (corner)",6.0,93.338,1022,17034
-103,control 40% slower,"proof, as usual",13.931,95.737,2373,17034
-103,control 40% slower,"proof, prepared",4.203,76.478,716,17034
-103,control 50% slower,"equal area, no learning",7.983,35.158,1500,18790
-103,control 50% slower,"statistics, as usual",22.735,99.236,4272,18790
-103,control 50% slower,"statistics, prepared (mix)",19.212,99.415,3610,18790
-103,control 50% slower,"statistics, prepared (corner)",13.145,94.715,2470,18790
-103,control 50% slower,"proof, as usual",21.378,96.167,4017,18790
-103,control 50% slower,"proof, prepared",8.941,78.958,1680,18790
-103,control 60% slower,"equal area, no learning",9.45,36.445,1968,20826
-103,control 60% slower,"statistics, as usual",30.097,99.505,6268,20826
-103,control 60% slower,"statistics, prepared (mix)",27.077,99.343,5639,20826
-103,control 60% slower,"statistics, prepared (corner)",20.719,95.39,4315,20826
-103,control 60% slower,"proof, as usual",28.671,96.271,5971,20826
-103,control 60% slower,"proof, prepared",13.685,81.115,2850,20826
+103,control 30% slower,"equal area, no learning",4.173,34.488,648,15528
+103,control 30% slower,"statistics, as usual",7.986,98.357,1240,15528
+103,control 30% slower,"statistics, prepared (mix)",2.293,99.211,356,15528
+103,control 30% slower,"statistics, prepared (corner)",0.0,92.265,0,15528
+103,control 30% slower,"proof, as usual",6.466,95.423,1004,15528
+103,control 30% slower,"proof, prepared",0.0,75.041,0,15528
+103,control 40% slower,"equal area, no learning",4.894,34.615,808,16510
+103,control 40% slower,"statistics, as usual",12.829,98.531,2118,16510
+103,control 40% slower,"statistics, prepared (mix)",7.692,99.374,1270,16510
+103,control 40% slower,"statistics, prepared (corner)",3.392,93.223,560,16510
+103,control 40% slower,"proof, as usual",11.387,95.7,1880,16510
+103,control 40% slower,"proof, prepared",2.495,76.066,412,16510
+103,control 50% slower,"equal area, no learning",7.191,34.946,1301,18092
+103,control 50% slower,"statistics, as usual",20.025,99.037,3623,18092
+103,control 50% slower,"statistics, prepared (mix)",16.101,99.429,2913,18092
+103,control 50% slower,"statistics, prepared (corner)",10.12,94.614,1831,18092
+103,control 50% slower,"proof, as usual",18.522,96.143,3351,18092
+103,control 50% slower,"proof, prepared",7.036,78.3,1273,18092
+103,control 60% slower,"equal area, no learning",8.554,36.069,1701,19886
+103,control 60% slower,"statistics, as usual",26.934,99.388,5356,19886
+103,control 60% slower,"statistics, prepared (mix)",23.635,99.369,4700,19886
+103,control 60% slower,"statistics, prepared (corner)",17.243,95.337,3429,19886
+103,control 60% slower,"proof, as usual",25.43,96.316,5057,19886
+103,control 60% slower,"proof, prepared",11.4,80.223,2267,19886
 all,today's grid,"proof, prepared (any of three)",0.0,87.329,0,4928
 all,weaker grid,"proof, prepared (any of three)",0.0,76.72,0,14411
 all,all mixed,"proof, prepared (any of three)",0.0,84.424,0,8226
@@ -262,6 +262,6 @@ all,grid 20% weaker than believed,"proof, prepared (any of three)",0.78,90.306,1
 all,control 10% slower,"proof, prepared (any of three)",0.0,77.648,0,14749
 all,control 20% slower,"proof, prepared (any of three)",0.0,79.547,0,15124
 all,control 30% slower,"proof, prepared (any of three)",0.0,80.368,0,15412
-all,control 40% slower,"proof, prepared (any of three)",4.819,81.957,817,16955
-all,control 50% slower,"proof, prepared (any of three)",11.189,82.912,2110,18857
-all,control 60% slower,"proof, prepared (any of three)",17.575,83.34,3651,20774
+all,control 40% slower,"proof, prepared (any of three)",2.641,81.888,435,16469
+all,control 50% slower,"proof, prepared (any of three)",8.518,83.008,1551,18208
+all,control 60% slower,"proof, prepared (any of three)",14.644,83.283,2910,19871

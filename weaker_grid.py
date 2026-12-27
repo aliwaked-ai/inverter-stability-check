@@ -58,7 +58,7 @@ def locks_back(e, x, s, slower, h=5e-5):
             di = W0 / (xf + X) * (u - 1 - (.005 + 1j * xf + Z) * i); volt = (1 + Z * i + X / W0 * di) * back
             return KP * volt.imag + z, KI * volt.imag, di, .005 / tc * (1 - i * back), (volt - v) / tf
         d, z, i = s[n] + e[n], x[n] * WN, np.exp(1j * (s[n] + e[n])); q, v = .005 + 0j, 1 / i + Z
-        for _ in range(16000):
+        for _ in range(80000):                                                             # up to 4 s, because slow control swings for long
             a = rate(d, z, i, q, v); a = rate(d + h / 2 * a[0], z + h / 2 * a[1], i + h / 2 * a[2], q + h / 2 * a[3], v + h / 2 * a[4])
             d += h * a[0]; z += h * a[1]; i += h * a[2]; q += h * a[3]; v += h * a[4]
             if abs(d - s[n]) > 5.6: break

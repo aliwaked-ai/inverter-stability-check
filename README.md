@@ -17,32 +17,32 @@ Unsafe states that pass, in per cent. Mean of three repeats, except for the last
 
 | Check | Strength 3 to 6 | Strength 1.5 to 3 | The mix | Hardest corner | Control 40% slower |
 |---|---|---|---|---|---|
-| Equal area, no learning | 9.1 | 3.9 | 5.9 | 6.6 | 5.6 |
-| Statistics, as usual | 0.8 | 3.0 | 3.7 | 15.6 | 14.5 |
-| Statistics, prepared, limit from the mix | 0.0 | 0.0 | 1.2 | 11.3 | 10.3 |
-| Statistics, prepared, limit from the corner | 0.0 | 0.0 | 0.0 | 1.0 | 6.0 |
-| Proof, as usual | 0.0 | 2.2 | 2.0 | 12.0 | 13.6 |
-| Proof, prepared | 0.0 | 0.0 | 0.0 | 0.1 | 4.2 |
-| Proof, prepared, any of the three | 0.0 | 0.0 | 0.0 | 0.2 | 4.8 |
+| Equal area, no learning | 9.1 | 3.9 | 5.9 | 6.6 | 4.9 |
+| Statistics, as usual | 0.8 | 3.0 | 3.7 | 15.6 | 12.2 |
+| Statistics, prepared, limit from the mix | 0.0 | 0.0 | 1.2 | 11.3 | 7.6 |
+| Statistics, prepared, limit from the corner | 0.0 | 0.0 | 0.0 | 1.0 | 3.5 |
+| Proof, as usual | 0.0 | 2.2 | 2.0 | 12.0 | 11.1 |
+| Proof, prepared | 0.0 | 0.0 | 0.0 | 0.1 | 2.3 |
+| Proof, prepared, any of the three | 0.0 | 0.0 | 0.0 | 0.2 | 2.6 |
 
 Safe states that are accepted, in per cent:
 
 | Check | Strength 3 to 6 | Strength 1.5 to 3 | The mix | Hardest corner | Control 40% slower |
 |---|---|---|---|---|---|
-| Equal area, no learning | 39.4 | 33.1 | 37.4 | 36.2 | 34.8 |
-| Statistics, as usual | 99.6 | 96.5 | 98.2 | 99.4 | 98.5 |
+| Equal area, no learning | 39.4 | 33.1 | 37.4 | 36.2 | 34.6 |
+| Statistics, as usual | 99.6 | 96.5 | 98.2 | 99.4 | 98.3 |
 | Statistics, prepared, limit from the mix | 98.4 | 96.0 | 97.5 | 99.5 | 99.3 |
-| Statistics, prepared, limit from the corner | 95.1 | 88.1 | 93.2 | 97.7 | 93.6 |
+| Statistics, prepared, limit from the corner | 95.1 | 88.1 | 93.2 | 97.7 | 93.5 |
 | Proof, as usual | 89.8 | 93.3 | 90.5 | 96.1 | 95.4 |
 | Proof, prepared | 85.3 | 64.5 | 79.7 | 75.3 | 68.6 |
-| Proof, prepared, any of the three | 87.3 | 76.7 | 84.4 | 87.0 | 82.0 |
+| Proof, prepared, any of the three | 87.3 | 76.7 | 84.4 | 87.0 | 81.9 |
 
 *The mix* has grid strengths from 1.5 to 6, a believed strength up to 10% off and control up to 20% faster or slower. *The hardest corner* is a grid of strength 1.5 to 3 that is 10% weaker than believed, with control 20% slower. The last column lies outside of what the checks were prepared for.
 
 - On the stronger grids nothing shows that anything is wrong. The proof as usual passes only 4 of 14,975 unsafe states there, although its equations leave out the delays of the control.
 - An average can hide its worst part. With the limit from the mix, 1.2% pass on the mix and 11.3% in its hardest corner.
 - One prepared proof accepts between 48% and 74% of the safe states in the weaker grid, depending on how well its network was trained. Every proof holds on its own, so a state is safe if any of the three approves it. Together they accept 77%.
-- Both guarantees end where their assumption ends. With control 40% slower, 6.0% and 4.2% of the unsafe states pass the prepared checks.
+- Both guarantees end where their assumption ends. With control 40% slower, 3.5% and 2.3% of the unsafe states pass the prepared checks.
 
 ![Unsafe states that pass when the grid or the control is not as believed](how_far_it_holds.png)
 
@@ -67,7 +67,7 @@ python weaker_grid.py
 python figures.py
 ```
 
-The second line takes about half an hour on two processor cores. It writes `results.csv` and `plane.npz`, and the third line draws the figures from them. The whole study was repeated on a second computer (Windows instead of Linux) and gave identical numbers in all 266 rows of `results.csv`.
+The second line takes about half an hour on two processor cores. It writes `results.csv` and `plane.npz`, and the third line draws the figures from them. Version 1 was repeated on a second computer (Windows instead of Linux) and gave identical numbers in all 266 rows of `results.csv`. Version 2 changes 69 of these rows, all of them for control that is at least 30% slower.
 
 `check_models.py` checks the models: an independent solver gives the same verdict as the detailed model in 400 of 400 runs, and with control ten times faster the detailed model agrees with the textbook model in 400 of 400. Simulated exactly, the textbook model calls 14.3% of the unsafe states on grids of strength 1.5 to 3 safe. With the delay term it is 0.8%. On the simple model, with a delay term that jumps at random between 0 and 2, none of 47,717 approved states slips.
 
@@ -77,6 +77,7 @@ The second line takes about half an hour on two processor cores. It writes `resu
 - The first prepared statistics had their limit from the mix only. The tests of single conditions showed the gap.
 - Learning the remaining distance itself gave almost no proven region. Learning its logarithm did.
 - These choices were made with other random numbers than the ones reported.
+- Version 1 followed each state for 0.8 s only and counted states that swing for longer as unsafe. Version 2 follows them for 4 s. This changes only the tests with control at least 30% slower: at 40%, 3.5% and 2.3% pass the prepared checks and not 6.0% and 4.2%.
 
 ## Limits
 
